@@ -1,0 +1,5 @@
+{
+  "name": "BNPL Risk Guard",
+  "description": "A mobile-first prototype to help users understand the financial impact and risk of Buy Now Pay Later (BNPL) purchases.",
+  "requestFramePermissions": []
+}
